@@ -24,10 +24,6 @@
       "translation_key": "recipe.tcompat.requirement.ignitium"
     },
     {
-      "type": "tconstruct:reduce_tool_damage",
-      "flat": 1.0
-    },
-    {
       "type": "tconstruct:stat_boost",
       "flat": 3.0,
       "operation": "add",

@@ -226,7 +226,6 @@ public class TCModifierProv extends AbstractModifierProvider implements IConditi
                 .addModule(KnockbackModule.builder().formula().constant(0.0f).build());
         buildModifier(TCModifiers.ignitium, modLoaded("cataclysm"))
                 .addModule(ModifierRequirementsModule.builder().requireModifier(ModifierIds.netherite, 1).translationKey("recipe.tcompat.requirement.ignitium").build())
-                .addModule(ReduceToolDamageModule.builder().flat(1))
                 .addModule(StatBoostModule.add(ToolStats.ARMOR).toolTag(TinkerTags.Items.WORN_ARMOR).flat(3))
                 .addModule(StatBoostModule.add(ToolStats.ARMOR_TOUGHNESS).toolTag(TinkerTags.Items.WORN_ARMOR).flat(1))
                 .addModule(StatBoostModule.add(ToolStats.KNOCKBACK_RESISTANCE).toolTag(TinkerTags.Items.WORN_ARMOR).flat(0.05f));
